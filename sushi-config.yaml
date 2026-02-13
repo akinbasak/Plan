@@ -1,0 +1,210 @@
+
+# ╭──────────────────────────────────────ImplementationGuide───────────────────────────────────────╮
+# │  The properties below are used to create the ImplementationGuide resource. For a list of       │
+# │  supported properties, see: https://fshschool.org/sushi/configuration/                         │
+# ╰────────────────────────────────────────────────────────────────────────────────────────────────╯
+id: smart.who.int.ig-starter-kit
+canonical: http://smart.who.int/ig-starter-kit
+name: IgStarterKit
+status: draft
+version: 2.1.0
+fhirVersion: 5.0.0
+# copyright:
+copyrightYear: 2023+
+releaseLabel: "ci-build"
+title: "SMART Guidelines Starter Kit"
+description: "SMART Guidelines Starter Kit with L2 and L3 SOP"
+license: CC-BY-SA-3.0-IGO
+
+# dependencies:
+#  hl7.fhir.core:
+#    id: r4b
+#    version: 4.6.0
+#    reason: |
+#      This IG leverages subscription constructs pre-adopted from R4B.  Importing this IG makes the relevant terminologies available.
+  # hl7.terminology: 5.5.0
+  # hl7.fhir.uv.extensions.r4: 
+  #   id: ext
+  #   version: 5.1.0
+  # hl7.fhir.uv.cql:
+  #   id: cql
+  #   version: 1.0.0
+  #   reason: This IG uses CQL profiles and capabilities provided by the Using CQL With FHIR IG
+  # hl7.fhir.uv.crmi:
+  #   id: crmi
+  #   version: 1.0.0
+  #   reason: This IG uses content management profiles and capabilities provided by CRMI
+  # hl7.fhir.uv.sdc:
+  #   id: sdc
+  #   version: 3.0.0
+  #   reason: This IG uses questionnaire profiles and capabilities provided by SDC
+  # hl7.fhir.uv.cpg:
+  #   id: cpg
+  #   version: current
+  #   reason: This IG uses computable guideline profiles and capabilities provided by CPG
+  # hl7.fhir.us.cqfmeasures:
+  #   id: cqfm
+  #   version: current
+  #   reason: This IG uses quality measure profiles and capabilities provided by CQF Measures
+
+menu:
+  # Top: 
+  #   Section 1: section1.html
+  #   Section 2:
+  #     Section 2.1: section21.html
+  #     Section 2.2: section22.html
+  #   Section 3: section3.html
+
+  Home: 
+    Overview: index.html
+    SMART Guidelines Community: cop.html
+  IG Setup:
+    GitHub Repositories: 'ig_repositories.html'
+    GitHub Setup: 'ig_setup.html'
+    Configuration: 'ig_configuration.html'
+    Publication: 'ig_publication.html'
+  L2 Authoring:
+    Overview: 'l2_authoring_overview.html'
+    Authoring a L2 DAK : 'l2_dak_authoring.html'
+    L2 DAK Templates: 'l2_templates.html'
+    L2 DAK FAQ : 'l2_faq.html'
+  L3 Authoring:
+    Overview: 'authoring_overview.html'
+    Commons and Governance: 
+      Governance overview: gov_overview.html
+      Concept Governance: gov_concepts.html
+    Authoring Narrative content: 'narrative.html'
+    Authoring Artifacts: 
+      Authoring Conventions: 'authoring_conventions.html'
+      Structure of the SOP IG: 'structure.html'
+      Personas: 'l3_personas.html'
+      User scenarios: 'l3_scenarios.html'
+      Business Processes: 'l3_processes.html'
+      Logical Models: 'l3_logicalmodels.html'
+      Value Sets: 'l3_valuesets.html'
+      Code Systems: 'l3_codesystems.html'
+      Concept Maps: 'l3_conceptmaps.html'
+      Profiles: 'l3_profiles.html'
+      Decision Tables: 'l3_decisiontables.html'
+      Indicators: 'l3_indicators.html'
+      Libraries: 'l3_libraries.html'
+      CQL: 'l3_cql.html'
+      Forms: 'l3_forms.html'
+      Structure Maps: 'l3_structuremaps.html'
+      Testing: 'l3_testing.html'
+      Requirements: 'l3_requirements.html'
+      Examples: 'l3_examples.html'
+    Versioning: 'versioning.html'
+    ArchiMate Diagrams:
+      L2 : 'diagram_l2_overview.html'
+      L3 : 'diagram_l3_overview.html'
+      Content Types : 'diagram_content_types.html'
+      Diagrams Legend: 'diagram_legend.html'
+  L4 Authoring: 
+    L4: 'l4-compliance.html'
+  Validating IG:
+    QA Check: 'qa_check.html'
+  Indices:
+    Artifacts: 'artifacts.html'
+
+
+pages: 
+  index.md:
+    title: "Home"
+    cop.md: 
+      title: "SMART Guidelines Community"
+    license.md:
+      title: "License"
+    changes.md:
+      title: "Change Log"
+  ig_repositories.md:
+    title: "GitHub Repositories"
+    ig_setup.md:
+      title: "Github Setup"
+    ig_configuration.md:
+      title: "ImplementationGuide Configuration"
+    ig_publication.md:
+      title: "IG Publication"
+  l2_authoring_overview.md:
+    title: "L2 Authoring Overview"
+    l2_dak_authoring.md:
+      title: "Authoring a L2 DAK"
+    l2_templates.md:
+      title: "L2 DAK Templates"
+    l2_faq.md:
+      title: "L2 DAK FAQ"
+  l4_compliance.md:
+      title: "L4 Compliance"
+  authoring_overview.md:
+    title: "L3 Authoring Overview"
+    gov_overview.md:
+      title: "Governance Overview"
+      gov_concepts.md:
+        title: "Concept Governance"
+    narrative.md:
+      title: "Authoring Narrative content"
+    authoring_conventions.md:
+      title: "Authoring Conventions"
+      structure.md:
+        title: "Structure of the SOP IG"
+      l3_personas.md:
+        title: "Personas"
+      l3_scenarios.md:
+        title: "User Scenarios"
+      l3_processes.md:
+        title: "Business Processes"
+      l3_logicalmodels.md:
+        title: "Logical Models"
+      l3_valuesets.md :
+        title: "Value Sets"
+      l3_codesystems.md :
+        title: "Code Systems"
+      l3_conceptmaps.md:
+        title: "Concept Maps"
+      l3_profiles.md :
+        title: "Profiles"
+      l3_decisiontables.md :
+        title: "Decision Tables"
+      l3_indicators.md:
+        title: "Indicators"
+      l3_libraries.md :
+        title: "Libraries"
+      l3_cql.md:
+        title: "CQL"
+      l3_forms.md:
+        title: "Forms"
+      l3_structuremaps.md :
+        title: "Structure Maps"
+      l3_testing.md :
+        title: "Testing"
+      l3_requirements.md:
+        title: "Requirements"
+      l3_examples.md:
+        title: "Examples"
+    versioning.md:
+      title: "Versioning"    
+    diagram_legend.md:
+      title: "ArchiMate Diagrams Legend"
+      diagram_l2_overview.md:
+        title: "L2 ArchiMate Diagram"
+      diagram_l3_overview.md:
+        title: "L3 ArchiMate Diagram"
+      diagram_content_types.md:
+        title: "Content Types ArchiMate Diagram"
+  validating_ig.md:
+    title: "Validating IG"
+    qa_check.md:
+      title: "QA check"
+    checklist.md:
+      title: "Checklist"
+  indices.md:
+    title: "Indices"
+
+
+publisher:
+  name: WHO
+  url: http://smart.who.int
+  email: smart@who.int
+# contact:
+jurisdiction: http://unstats.un.org/unsd/methods/m49/m49.htm#001
+# experimental: true
